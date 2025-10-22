@@ -6,7 +6,7 @@ function App() {
   const [users, setUsers] = useState([]);
 
   useEffect(() => {
-    axios.get("/users")
+    axios.get("https://backend22-bmzxf81q.b4a.run/users")
       .then((res) => setUsers(res.data))
       .catch((err) => console.error(err));
   }, []);
